@@ -4,9 +4,7 @@
   category: Hands
   icon: _Monkestation/Interface/Emotes/crack.png
   blacklist:
-    components:
-    - BorgChassis
-    - Ghost
+  # Moff - Replaced components with a tag blacklisting Silicons
     tags:
     - SiliconEmotes
   chatMessages: ["ms-chat-emote-msg-knuckles"]
